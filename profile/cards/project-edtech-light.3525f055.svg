@@ -19,7 +19,7 @@ text{font-variant-ligatures:none}
 <rect x="0" y="0" width="630" height="272" fill="#FFFDF9"/>
 <rect x="0" y="0" width="630" height="4" fill="#8B7FB0"/>
 <path d="M438 34 L498 56 L562 28 M498 56 L548 76 M438 34 L466 78" fill="none" stroke="#8B7FB0" stroke-width="1.8" class="synapse"/><circle cx="438" cy="34" r="4.5" fill="#8B7FB0"/><circle cx="498" cy="56" r="6" fill="#574C7A" class="dotPulse" style="transform-box:fill-box;transform-origin:center"/><circle cx="562" cy="28" r="4.5" fill="#8B7FB0"/><circle cx="548" cy="76" r="4" fill="#D4CCE6"/><circle cx="466" cy="78" r="4" fill="#D4CCE6"/>
-<rect x="26" y="22" width="54.4" height="22" rx="11" fill="#F1EEF7" stroke="#D4CCE6" stroke-width="1"/>
+<rect x="26" y="22" width="56.4" height="22" rx="11" fill="#F1EEF7" stroke="#D4CCE6" stroke-width="1"/>
 <circle cx="37" cy="33" r="3.6" fill="#6F9982" class="dotPulse" style="transform-box:fill-box;transform-origin:center"/>
 <text x="46" y="37" font-family="JBM,monospace" font-size="11" font-weight="700" fill="#574C7A" text-anchor="start">Live</text>
 <text x="26" y="74" font-family="Spec,Georgia,serif" font-size="24" font-weight="700" fill="#24211E" text-anchor="start">FPT Ôn Tập &amp; AI Bot</text>

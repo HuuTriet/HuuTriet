@@ -1,12 +1,12 @@
 {
   "username": "HuuTriet",
   "fullName": "Nguyễn Hữu Triết",
-  "role": "Software Engineer · Full-Stack (.NET, NestJS, React) & UI/UX",
+  "role": "Founder · Intermol Tech & De Fluers · Full-Stack & UI/UX",
   "cvDriveUrl": "https://drive.google.com/drive/folders/10lTpi_X_NEcVFMwPJVf_deABZi3M8MQQ?usp=sharing",
   "taglines": [
-    "Former .NET Software Engineer Intern · FPT Software Da Nang",
-    "Founder & Solo Developer · LifeTrack Tech (NestJS, React, Docker)",
-    "Web & Graphic Designer · ARTERA HOME · TAR UMT Malaysia Exchange"
+    "Founder & System Architect · Intermol Tech (F-Shark 2026)",
+    "Founder & Builder · De Fluers Studio (de-fluers.vercel.app)",
+    "Former .NET Engineer Intern · FPT Software · ARTERA HOME"
   ],
   "status": "Open to opportunities",
   "location": "Da Nang, Vietnam",
@@ -16,21 +16,21 @@
   },
   "about": {
     "bio": [
-      "Final-year Software Engineering student at FPT University Da Nang, focused on building reliable full-stack systems and clean visual interfaces.",
-      "Experienced across backend engineering at FPT Software, solo product architecture at LifeTrack Tech, and brand/web design at ARTERA HOME."
+      "Founder & Architect of Intermol Tech (HealthTech startup, F-Shark 2026) and Founder of De Fluers floral studio & e-commerce web.",
+      "Final-year Software Engineering student at FPT University Da Nang, uniting backend architecture at FPT Software with product ownership and brand craft."
     ],
     "journey": [
       {
         "year": "2026",
-        "accent": "apricot",
-        "title": "Web & Graphic Designer — ARTERA HOME",
-        "detail": "Brand identity & web visuals · Shipped Badminton Pro Online (Godot 4.8) & SEB Test LMS"
+        "accent": "rose",
+        "title": "Founder — Intermol Tech (F-Shark 2026) & De Fluers Studio",
+        "detail": "HealthTech microservices + wearable · Luxury flower boutique & live Next.js/NestJS web"
       },
       {
         "year": "2025",
         "accent": "sage",
-        "title": "Intern .NET Engineer — FSoft Da Nang & Founder — LifeTrack Tech",
-        "detail": "ASP.NET Core Clean Architecture · Built 5-service Docker healthcare platform with Gemini AI"
+        "title": "Intern .NET Engineer — FSoft Da Nang · LifeTrack Core",
+        "detail": "ASP.NET Core Clean Architecture · Built 5-service Docker core that evolved into Intermol"
       },
       {
         "year": "2024",
@@ -46,25 +46,42 @@
       },
       {
         "year": "2022",
-        "accent": "rose",
+        "accent": "apricot",
         "title": "FPT University Da Nang · Freelancer (Upwork & OneForma)",
         "detail": "Started B.Sc. Software Engineering · 1st Place Mathematical Logic Competition Da Nang"
       }
     ]
   },
   "cv": {
-    "headline": "Full-Stack Engineer (.NET / NestJS / React) · UI/UX & Brand Designer",
-    "availability": "Open to Full-Stack, Backend & UI/UX Roles",
-    "summary": "Final-year Software Engineering student at FPT University Da Nang (Aug 2022 – Dec 2026) combining backend engineering discipline (FSoft .NET internship, Clean Architecture, Docker/Kong/Consul) with hands-on UI/UX and graphic design craft (ARTERA HOME, Upwork, LifeTrack Tech).",
+    "headline": "Founder (Intermol Tech & De Fluers) · Full-Stack Engineer (.NET / NestJS / React)",
+    "availability": "Open to Full-Stack, Backend & Product Engineering Roles",
+    "summary": "Founder of Intermol Tech (HealthTech startup, F-Shark 2026) and De Fluers boutique floral studio, final-year Software Engineering student at FPT University Da Nang combining backend architecture (FPT Software .NET internship, microservices, Docker/Kong) with end-to-end product & brand craft.",
     "experience": [
+      {
+        "role": "Founder & System Architect",
+        "org": "Intermol Tech · HealthTech & Wearable IoT (F-Shark 2026)",
+        "period": "2025 – Present",
+        "accent": "sage",
+        "bullets": [
+          "Leading 6-person team building 14-module 3-role PWA, NestJS microservices, RxNav DDI, Gemini AI & INTERMOL Band"
+        ]
+      },
+      {
+        "role": "Founder & Full-Stack Builder",
+        "org": "De Fluers · Boutique Flower Studio & Web (Da Nang)",
+        "period": "2026 – Present",
+        "accent": "rose",
+        "bullets": [
+          "Founded floral studio & shipped live e-commerce + ops platform (Next.js 16, NestJS 11, Prisma, VietQR/SePay)"
+        ]
+      },
       {
         "role": "Intern .NET (Software Engineer)",
         "org": "FSoft Da Nang — FPT Software",
         "period": "Apr 2025 – Sep 2025",
         "accent": "periwinkle",
         "bullets": [
-          "Built ASP.NET Core & EF Core RESTful APIs with Clean Architecture, SOLID & JWT auth",
-          "SQL Server optimization, Swagger/OpenAPI, xUnit/Moq tests & CI/CD in Agile/Scrum"
+          "ASP.NET Core & EF Core Clean Architecture APIs, JWT auth, SQL Server tuning, xUnit/Moq & CI/CD in Agile/Scrum"
         ]
       },
       {
@@ -77,21 +94,12 @@
         ]
       },
       {
-        "role": "EIA & DTM Data Analyst",
-        "org": "Environmental & Regional Forecasting",
-        "period": "Mar 2023 – Present",
-        "accent": "sage",
+        "role": "EIA/DTM Analyst & Freelancer",
+        "org": "Regional Forecasting · Upwork & OneForma",
+        "period": "2022 – Present",
+        "accent": "lavender",
         "bullets": [
-          "Environmental impact assessments, DTM analysis & meteorological/hydrological data"
-        ]
-      },
-      {
-        "role": "Freelancer — Web, Graphic & Copywriting",
-        "org": "Upwork & OneForma",
-        "period": "Oct 2022 – Present",
-        "accent": "rose",
-        "bullets": [
-          "Web design, graphic design and content creation for international clients"
+          "Environmental/DTM meteorological data analysis plus web design, graphic design & copywriting for global clients"
         ]
       }
     ],
@@ -124,11 +132,11 @@
     ],
     "competencies": [
       { "name": "Backend APIs (ASP.NET Core · NestJS · Node)", "level": 92, "accent": "periwinkle" },
-      { "name": "Full-Stack Web (React 18 · Next.js · TypeScript)", "level": 90, "accent": "sage" },
-      { "name": "UI/UX & Brand Design (Figma · ARTERA HOME)", "level": 88, "accent": "apricot" },
+      { "name": "Full-Stack Web (React 19 · Next.js 16 · TS)", "level": 90, "accent": "sage" },
+      { "name": "UI/UX & Brand Design (De Fluers · ARTERA)", "level": 88, "accent": "apricot" },
       { "name": "Databases & Cache (SQL Server · Postgres · Redis)", "level": 86, "accent": "sand" },
       { "name": "DevOps & Microservices (Docker · AWS · Kong)", "level": 84, "accent": "lavender" },
-      { "name": "AI & 3D Integration (Gemini · Claude · Godot)", "level": 82, "accent": "rose" }
+      { "name": "AI & IoT HealthTech (Gemini · RxNav · OCR)", "level": 82, "accent": "rose" }
     ],
     "languages": [
       { "name": "Vietnamese", "level": "Native" },
@@ -160,15 +168,27 @@
   ],
   "projects": [
     {
-      "id": "lifetrack",
-      "name": "LifeTrack Tech",
-      "role": "Founder & Solo Developer",
+      "id": "intermol",
+      "name": "Intermol Tech",
+      "role": "Founder · System Architect & AI/ML Lead",
       "url": "https://github.com/HuuTriet/LifeTrack-Tech",
-      "description": "Elderly health and medication-monitoring platform integrating RxNav, Gmail SMTP & Gemini AI on a 5-service Docker stack with Kong & Consul.",
+      "description": "Elderly HealthTech & 24/7 wearable startup (F-Shark 2026): 14-module 3-role PWA, NestJS microservices, NIH RxNav DDI, OCR & Gemini AI.",
       "language": "TypeScript",
-      "tags": ["NestJS 10", "React 18", "Gemini AI", "Docker"],
-      "status": "Founder",
+      "tags": ["NestJS 10", "React PWA", "Gemini AI", "Kong/Docker"],
+      "status": "Founder · F-Shark",
       "accent": "sage"
+    },
+    {
+      "id": "defluers",
+      "name": "De Fluers",
+      "role": "Founder · Floral Studio & Full-Stack Web",
+      "url": "https://de-fluers.vercel.app",
+      "liveUrl": "https://de-fluers.vercel.app",
+      "description": "Da Nang boutique flower studio & live storefront: ready-bouquet holds, 4-step custom quotes, VietQR/SePay webhooks & RBAC ops console.",
+      "language": "TypeScript",
+      "tags": ["Next.js 16", "NestJS 11", "Prisma", "SePay QR"],
+      "status": "Founder · Live",
+      "accent": "rose"
     },
     {
       "id": "crypto",
@@ -201,18 +221,6 @@
       "language": "GDScript",
       "tags": ["Godot 4.8", "FastAPI", "ENet UDP", "Docker"],
       "status": "3D Game",
-      "accent": "rose"
-    },
-    {
-      "id": "seb",
-      "name": "SEB Test LMS",
-      "role": "Full-Stack Creator",
-      "url": "https://github.com/HuuTriet/seb-test-lms",
-      "liveUrl": "https://seb-test-lms.vercel.app",
-      "description": "Safe Exam Browser integration LMS built with Next.js 14 App Router, TypeScript and cryptographic ConfigKeyHash header verification.",
-      "language": "TypeScript",
-      "tags": ["Next.js 14", "SEB Auth", "Vercel"],
-      "status": "Live",
       "accent": "periwinkle"
     },
     {
@@ -238,6 +246,14 @@
       "accent": "apricot"
     },
     {
+      "id": "defluers",
+      "icon": "flower",
+      "label": "De Fluers",
+      "handle": "de-fluers.vercel.app",
+      "url": "https://de-fluers.vercel.app",
+      "accent": "rose"
+    },
+    {
       "id": "linkedin",
       "icon": "linkedin",
       "label": "LinkedIn",
@@ -251,14 +267,6 @@
       "label": "Email",
       "handle": "nhuutriet04@gmail.com",
       "url": "mailto:nhuutriet04@gmail.com",
-      "accent": "rose"
-    },
-    {
-      "id": "portal",
-      "icon": "globe",
-      "label": "Live Portal",
-      "handle": "fpt-ontap · seb-lms",
-      "url": "https://huutriet.github.io/fpt-ontap/",
       "accent": "sage"
     }
   ]

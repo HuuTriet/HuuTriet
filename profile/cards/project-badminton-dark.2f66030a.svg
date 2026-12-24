@@ -17,12 +17,12 @@ text{font-variant-ligatures:none}
 </defs>
 <g clip-path="url(#cardClip)">
 <rect x="0" y="0" width="630" height="272" fill="#222026"/>
-<rect x="0" y="0" width="630" height="4" fill="#D9A0AC"/>
-<path d="M412 72 Q498 14 584 70" fill="none" stroke="#573D44" stroke-width="1.8" stroke-dasharray="5 5"/><line x1="498" y1="50" x2="498" y2="86" stroke="#7E766E" stroke-width="1.8"/><g transform="translate(498 42)"><g><circle cx="0" cy="0" r="5.5" fill="#D9A0AC"/><polygon points="-4,0 -14,-6 -14,6" fill="#EBBDC7" opacity=".85"/><animateMotion dur="2.1s" repeatCount="indefinite" rotate="auto" path="M-86 30 Q0 -28 86 28"/></g></g>
-<rect x="26" y="22" width="66.2" height="22" rx="11" fill="#35262A" stroke="#573D44" stroke-width="1"/>
-<text x="36" y="37" font-family="JBM,monospace" font-size="11" font-weight="700" fill="#EBBDC7" text-anchor="start">3D Game</text>
+<rect x="0" y="0" width="630" height="4" fill="#9AB8D9"/>
+<path d="M412 72 Q498 14 584 70" fill="none" stroke="#3E4F63" stroke-width="1.8" stroke-dasharray="5 5"/><line x1="498" y1="50" x2="498" y2="86" stroke="#7E766E" stroke-width="1.8"/><g transform="translate(498 42)"><g><circle cx="0" cy="0" r="5.5" fill="#9AB8D9"/><polygon points="-4,0 -14,-6 -14,6" fill="#B9D1EC" opacity=".85"/><animateMotion dur="2.1s" repeatCount="indefinite" rotate="auto" path="M-86 30 Q0 -28 86 28"/></g></g>
+<rect x="26" y="22" width="66.2" height="22" rx="11" fill="#262F3A" stroke="#3E4F63" stroke-width="1"/>
+<text x="36" y="37" font-family="JBM,monospace" font-size="11" font-weight="700" fill="#B9D1EC" text-anchor="start">3D Game</text>
 <text x="26" y="74" font-family="Spec,Georgia,serif" font-size="24" font-weight="700" fill="#F2EDE6" text-anchor="start">Badminton Pro Online</text>
-<text x="26" y="97" font-family="JBM,monospace" font-size="12.5" font-weight="700" fill="#EBBDC7" text-anchor="start">3D Game &amp; Backend Creator</text>
+<text x="26" y="97" font-family="JBM,monospace" font-size="12.5" font-weight="700" fill="#B9D1EC" text-anchor="start">3D Game &amp; Backend Creator</text>
 <text x="26" y="128" font-family="BeVN,sans-serif" font-size="14" font-weight="400" fill="#ADA49B" text-anchor="start">10-hero 3D arcade badminton (PC, Android &amp; Web) with full</text>
 <text x="26" y="150" font-family="BeVN,sans-serif" font-size="14" font-weight="400" fill="#ADA49B" text-anchor="start">BWF 1v1/2v2 rules, FastAPI, PostgreSQL 16, Redis &amp; ENet</text>
 <text x="26" y="172" font-family="BeVN,sans-serif" font-size="14" font-weight="400" fill="#ADA49B" text-anchor="start">UDP game server.</text>
@@ -35,9 +35,9 @@ text{font-variant-ligatures:none}
 <rect x="269.6" y="198" width="59.4" height="24" rx="7" fill="#2B2830" stroke="#393540" stroke-width="1"/>
 <text x="299.3" y="214" font-family="JBM,monospace" font-size="11.5" font-weight="700" fill="#F2EDE6" text-anchor="middle">Docker</text>
 <line x1="26" y1="236" x2="604" y2="236" stroke="#2F2C36" stroke-width="1"/>
-<circle cx="33" cy="254" r="4.8" fill="#D9A0AC"/>
+<circle cx="33" cy="254" r="4.8" fill="#9AB8D9"/>
 <text x="46" y="258" font-family="BeVN,sans-serif" font-size="13.5" font-weight="700" fill="#F2EDE6" text-anchor="start">GDScript</text>
-<text x="604" y="258" font-family="JBM,monospace" font-size="12.5" font-weight="700" fill="#EBBDC7" text-anchor="end">View repository ↗</text>
+<text x="604" y="258" font-family="JBM,monospace" font-size="12.5" font-weight="700" fill="#B9D1EC" text-anchor="end">View repository ↗</text>
 </g>
 <rect x="1" y="1" width="628" height="270" rx="18" fill="none" stroke="#393540" stroke-width="1.5"/>
 </svg>

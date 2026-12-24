@@ -9,9 +9,9 @@ text{font-variant-ligatures:none}
 @keyframes kenVert{0%{transform:translateY(4px) scale(1.04)}100%{transform:translateY(-14px) scale(1.11)}}
 .kenWave{transform-box:fill-box;transform-origin:center;animation:kenWave 6.5s ease-in-out infinite alternate}
 @keyframes kenWave{0%{transform:translate(0,0) rotate(-.7deg) scale(1.05)}100%{transform:translate(-8px,-4px) rotate(.8deg) scale(1.11)}}
-.barWave{transform-origin:0 0;animation:bw 5.5s cubic-bezier(.4,0,.2,1) 0.55s infinite}
+.barWave{transform-origin:0 0;animation:bw 5.5s cubic-bezier(.4,0,.2,1) 1.1s infinite}
 @keyframes bw{0%{transform:scaleX(0);opacity:.4}24%,74%{transform:scaleX(1);opacity:1}92%,100%{transform:scaleX(0);opacity:.3}}
-.icoLift{animation:il 5.5s ease-in-out 0.55s infinite}
+.icoLift{animation:il 5.5s ease-in-out 1.1s infinite}
 @keyframes il{0%,15%,55%,100%{transform:translateY(0)}32%{transform:translateY(-4px)}}
 </style>
 <defs>
@@ -19,15 +19,15 @@ text{font-variant-ligatures:none}
 
 </defs>
 <g clip-path="url(#cardClip)">
-<rect x="0" y="0" width="308" height="88" fill="#222026"/>
-<rect x="0" y="0" width="308" height="4" fill="#9AB8D9" class="barWave"/>
+<rect x="0" y="0" width="308" height="88" fill="#FFFDF9"/>
+<rect x="0" y="0" width="308" height="4" fill="#6E8EB2" class="barWave"/>
 <g class="icoLift">
-<circle cx="44" cy="46" r="22" fill="#262F3A" stroke="#3E4F63" stroke-width="1.2"/>
-<svg x="32" y="34" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B9D1EC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-3.5 6-3.5 6 0v4"/></svg>
+<circle cx="44" cy="46" r="22" fill="#EBF1F7" stroke="#C7D7E8" stroke-width="1.2"/>
+<svg x="32" y="34" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3F5D7D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-3.5 6-3.5 6 0v4"/></svg>
 </g>
-<text x="80" y="41" font-family="BeVN,sans-serif" font-size="16.5" font-weight="700" fill="#F2EDE6" text-anchor="start">LinkedIn</text>
-<text x="80" y="62" font-family="JBM,monospace" font-size="12.5" font-weight="400" fill="#ADA49B" text-anchor="start">in/huutrietse</text>
-<text x="286" y="51" font-family="BeVN,sans-serif" font-size="16" font-weight="700" fill="#9AB8D9" text-anchor="end">↗</text>
+<text x="80" y="41" font-family="BeVN,sans-serif" font-size="16.5" font-weight="700" fill="#24211E" text-anchor="start">LinkedIn</text>
+<text x="80" y="62" font-family="JBM,monospace" font-size="12.5" font-weight="400" fill="#6F675E" text-anchor="start">in/huutrietse</text>
+<text x="286" y="51" font-family="BeVN,sans-serif" font-size="16" font-weight="700" fill="#6E8EB2" text-anchor="end">↗</text>
 </g>
-<rect x="1" y="1" width="306" height="86" rx="18" fill="none" stroke="#393540" stroke-width="1.5"/>
+<rect x="1" y="1" width="306" height="86" rx="18" fill="none" stroke="#E5DDD0" stroke-width="1.5"/>
 </svg>

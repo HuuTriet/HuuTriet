@@ -63,13 +63,38 @@ export function stackCard(mode, { config }) {
 
 // Minimalist, tasteful, unmistakably moving vector illustrations for each of the 6 projects!
 function projectVisual(id, acc, T) {
-  if (id === 'lifetrack') {
-    // Live ECG Heartbeat Wave racing continuously every 2.4s!
+  if (id === 'intermol' || id === 'lifetrack') {
+    // Live ECG Heartbeat Wave + pulsing vital monitor node racing continuously every 2.2s!
     return {
-      css: `.ecgLine{stroke-dasharray:210;animation:ecg 2.4s linear infinite}@keyframes ecg{0%{stroke-dashoffset:210}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-210}}`,
+      css: `.ecgLine{stroke-dasharray:210;animation:ecg 2.2s linear infinite}@keyframes ecg{0%{stroke-dashoffset:210}60%{stroke-dashoffset:0}100%{stroke-dashoffset:-210}}`,
       svg:
         `<path d="M402 52 L442 52 L452 34 L464 72 L476 22 L488 64 L498 52 L592 52" fill="none" stroke="${acc.border}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>` +
-        `<path d="M402 52 L442 52 L452 34 L464 72 L476 22 L488 64 L498 52 L592 52" fill="none" stroke="${acc.main}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" class="ecgLine"/>`,
+        `<path d="M402 52 L442 52 L452 34 L464 72 L476 22 L488 64 L498 52 L592 52" fill="none" stroke="${acc.main}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" class="ecgLine"/>` +
+        `<circle cx="592" cy="52" r="4.5" fill="${acc.main}" class="dotPulse"/>`,
+    };
+  }
+  if (id === 'defluers') {
+    // Delicate botanical blossom gently blooming & swaying with drifting petal motes!
+    return {
+      css:
+        `.bloom{transform-box:fill-box;transform-origin:center;animation:blm 5.5s ease-in-out infinite}` +
+        `@keyframes blm{0%,100%{transform:scale(.94) rotate(-6deg)}50%{transform:scale(1.06) rotate(8deg)}}` +
+        `.pFloat{transform-box:fill-box;transform-origin:center;animation:pfl 4.6s ease-in-out infinite}` +
+        `@keyframes pfl{0%{transform:translate(0,6px) rotate(0deg);opacity:0}25%{opacity:.85}80%{opacity:.7}100%{transform:translate(22px,-22px) rotate(45deg);opacity:0}}`,
+      svg:
+        `<path d="M518 86 Q516 68 522 52" fill="none" stroke="${T.accents.sage.main}" stroke-width="2" stroke-linecap="round"/>` +
+        `<path d="M518 76 Q504 70 499 63 Q510 64 518 72 Z" fill="${T.accents.sage.soft}" stroke="${T.accents.sage.main}" stroke-width="1.2"/>` +
+        `<path d="M519 72 Q534 66 539 59 Q528 60 519 68 Z" fill="${T.accents.sage.soft}" stroke="${T.accents.sage.main}" stroke-width="1.2"/>` +
+        `<g class="bloom">` +
+        `<ellipse cx="522" cy="31" rx="8" ry="13" fill="${acc.soft}" stroke="${acc.main}" stroke-width="1.4"/>` +
+        `<ellipse cx="522" cy="31" rx="8" ry="13" fill="${acc.soft}" stroke="${acc.main}" stroke-width="1.4" transform="rotate(72 522 46)"/>` +
+        `<ellipse cx="522" cy="31" rx="8" ry="13" fill="${acc.soft}" stroke="${acc.main}" stroke-width="1.4" transform="rotate(144 522 46)"/>` +
+        `<ellipse cx="522" cy="31" rx="8" ry="13" fill="${acc.soft}" stroke="${acc.main}" stroke-width="1.4" transform="rotate(216 522 46)"/>` +
+        `<ellipse cx="522" cy="31" rx="8" ry="13" fill="${acc.soft}" stroke="${acc.main}" stroke-width="1.4" transform="rotate(288 522 46)"/>` +
+        `<circle cx="522" cy="46" r="5.5" fill="${T.accents.sand.main}"/>` +
+        `</g>` +
+        `<ellipse cx="554" cy="42" rx="4.5" ry="2.5" fill="${acc.main}" class="pFloat"/>` +
+        `<ellipse cx="486" cy="46" rx="4" ry="2.2" fill="${acc.border}" class="pFloat" style="animation-delay:2.1s"/>`,
     };
   }
   if (id === 'crypto') {
@@ -113,16 +138,6 @@ function projectVisual(id, acc, T) {
         `</g></g>`,
     };
   }
-  if (id === 'seb') {
-    // Cryptographic hexagonal shield with continuous scanning verification line!
-    return {
-      css: `.scanL{animation:scnl 2.6s ease-in-out infinite}@keyframes scnl{0%,100%{transform:translateY(-20px)}50%{transform:translateY(20px)}}`,
-      svg:
-        `<polygon points="528,18 560,34 560,68 528,84 496,68 496,34" fill="${acc.soft}" stroke="${acc.main}" stroke-width="1.8"/>` +
-        `<path d="M517 51 L525 59 L540 43" fill="none" stroke="${acc.text}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>` +
-        `<line x1="486" y1="51" x2="570" y2="51" stroke="${acc.main}" stroke-width="2" class="scanL"/>`,
-    };
-  }
   // edtech / AI neural flow
   return {
     css: `.synapse{stroke-dasharray:14 10;animation:syn 2s linear infinite}@keyframes syn{from{stroke-dashoffset:0}to{stroke-dashoffset:-48}}`,
@@ -140,8 +155,8 @@ export function projectCard(mode, p) {
   const vis = projectVisual(p.id, acc, T);
   if (vis.css) c.style(vis.css);
 
-  const isLive = p.status === 'Live';
-  const stW = textWidth(p.status, 11, 'mono') + (isLive ? 28 : 20);
+  const isLive = /live|founder/i.test(p.status);
+  const stW = textWidth(p.status, 11, 'mono') + (isLive ? 30 : 20);
 
   c.add(
     // Soft pastel top border accent
@@ -178,7 +193,7 @@ export function projectCard(mode, p) {
     `<line x1="26" y1="236" x2="604" y2="236" stroke="${T.borderSoft}" stroke-width="1"/>`,
     `<circle cx="33" cy="254" r="4.8" fill="${acc.main}"/>`,
     c.text(46, 258, p.language, { size: 13.5, bold: true, fill: T.ink }),
-    c.text(604, 258, p.liveUrl ? 'Live demo & repo ↗' : 'View repository ↗', {
+    c.text(604, 258, p.liveUrl ? (p.url === p.liveUrl ? 'Visit live website ↗' : 'Live demo & repo ↗') : 'View repository ↗', {
       size: 12.5,
       bold: true,
       family: 'mono',
@@ -215,7 +230,7 @@ export function footerCard(mode, { config, paintings }) {
   const rx = 324;
   c.add(
     c.text(rx, 50, `${config.fullName}  ·  ${config.location}`, { size: 22, family: 'serif', fill: T.ink }),
-    c.text(rx, 74, 'nhuutriet04@gmail.com  ·  linkedin.com/in/huutrietse  ·  CV on Google Drive', {
+    c.text(rx, 74, 'nhuutriet04@gmail.com  ·  de-fluers.vercel.app  ·  linkedin.com/in/huutrietse  ·  CV on Google Drive', {
       size: 13,
       family: 'mono',
       fill: T.sub,

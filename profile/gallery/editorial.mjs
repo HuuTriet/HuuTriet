@@ -66,11 +66,11 @@ export function heroCard(mode, { config, portrait, paintings }) {
     c.fitText(cx, 174, config.role, cw - 8, { size: 15.5, bold: true, fill: T.sub }),
   );
 
-  // Clean restrained credentials row (3 soft pastel pills — zero clash!)
+  // Clean restrained credentials row (3 soft pastel pills — founder-forward!)
   const pills = [
+    { label: 'Founder · Intermol Tech', acc: A.sage },
+    { label: 'Founder · De Fluers Studio', acc: A.rose },
     { label: 'FPT Software · .NET Alumni', acc: A.periwinkle },
-    { label: 'Founder · LifeTrack Tech', acc: A.sage },
-    { label: 'ARTERA HOME · Design', acc: A.apricot },
   ];
   let px = cx;
   pills.forEach((p, idx) => {
@@ -86,12 +86,12 @@ export function heroCard(mode, { config, portrait, paintings }) {
 
   // Natural human intro paragraph
   const bioLines = wrap(
-    'Software Engineering senior at FPT University Da Nang and TAR UMT Malaysia exchange alumnus — building scalable .NET & NestJS backends, React interfaces, and thoughtful visual design.',
-    64,
+    'Founder & System Architect of Intermol Tech (HealthTech · F-Shark 2026) and Founder of De Fluers floral studio — FPT University Da Nang & TAR UMT Malaysia alumnus.',
+    62,
     3,
   );
   bioLines.forEach((ln, i) => {
-    c.add(c.text(cx, 258 + i * 24, ln, { size: 14.8, fill: T.sub }));
+    c.add(c.text(cx, 258 + i * 24, ln, { size: 14.4, fill: T.sub }));
   });
 
   // Smooth Animated Sliding Role Carousel Box
@@ -104,7 +104,7 @@ export function heroCard(mode, { config, portrait, paintings }) {
   taglines.forEach((line, i) => {
     c.add(
       `<g class="tl${i}"${i > 0 ? ' opacity="0"' : ''}>`,
-      c.fitText(cx + 20, ty + 29, line, cw - 36, { size: 14, bold: true, fill: T.ink }),
+      c.fitText(cx + 20, ty + 29, line, cw - 40, { size: 13.2, bold: true, fill: T.ink }),
       `</g>`,
     );
   });
@@ -313,29 +313,29 @@ export function cvCard(mode, { config, paintings }) {
   // ============ LEFT CV COLUMN: EXPERIENCE (4 ROLES) + HONORS (NO SCORES!) ============
   c.add(c.text(L, 174, 'WORK EXPERIENCE', { size: 11.5, bold: true, family: 'mono', fill: T.muted, letterSpacing: '1.6' }));
 
-  let ey = 208;
+  let ey = 204;
   (cv.experience ?? []).forEach((exp) => {
     const acc = A[exp.accent] ?? A.periwinkle;
     c.add(
       c.rect(L, ey - 12, 4, 16, acc.main, '', 2),
-      c.fitText(L + 16, ey + 1, exp.role, 340, { size: 15.5, bold: true, fill: T.ink }),
-      c.text(splitX - 24, ey + 1, exp.period, { size: 11.5, family: 'mono', fill: acc.text, anchor: 'end' }),
-      c.fitText(L + 16, ey + 22, exp.org, 480, { size: 13.5, bold: true, fill: T.sub }),
+      c.fitText(L + 16, ey + 1, exp.role, 336, { size: 15, bold: true, fill: T.ink }),
+      c.text(splitX - 24, ey + 1, exp.period, { size: 11.2, family: 'mono', fill: acc.text, anchor: 'end' }),
+      c.fitText(L + 16, ey + 21, exp.org, 488, { size: 13, bold: true, fill: T.sub }),
     );
-    let by = ey + 44;
+    let by = ey + 40;
     for (const b of exp.bullets ?? []) {
-      const lines = wrap(b, 56, 2);
-      c.add(`<circle cx="${L + 21}" cy="${by - 4.5}" r="2.2" fill="${acc.main}"/>`);
+      const lines = wrap(b, 58, 2);
+      c.add(`<circle cx="${L + 21}" cy="${by - 4.5}" r="2.1" fill="${acc.main}"/>`);
       lines.forEach((ln, k) => {
-        c.add(c.text(L + 31, by + k * 18, ln, { size: 13, fill: T.sub }));
+        c.add(c.text(L + 31, by + k * 17, ln, { size: 12.6, fill: T.sub }));
       });
-      by += lines.length * 18 + 6;
+      by += lines.length * 17 + 4;
     }
-    ey = by + 12;
+    ey = by + 9;
   });
 
   // Honors & Awards (STRICTLY ZERO GRADES / ZERO TEST SCORES!)
-  const awY = Math.max(ey + 6, 622);
+  const awY = Math.max(ey + 8, 690);
   c.add(
     `<line x1="${L}" y1="${awY - 16}" x2="${splitX - 24}" y2="${awY - 16}" stroke="${T.borderSoft}" stroke-width="1.2"/>`,
     c.text(L, awY + 4, 'HONORS & AWARDS', { size: 11.5, bold: true, family: 'mono', fill: T.muted, letterSpacing: '1.6' }),

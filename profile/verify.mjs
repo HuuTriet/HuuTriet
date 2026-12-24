@@ -16,7 +16,7 @@ const fail = (msg) => {
   errors++;
 };
 
-const forbidden = /\b(896|gpa|diem|điểm|hcmnu|mark\.docx)\b|896\/1200|CV\.md/i;
+const forbidden = /\b(896|gpa|diem|điểm|hcmnu|mark\.docx)\b|896\/1200|CV\.md|seb-test-lms|seb test lms|seb-lms/i;
 if (forbidden.test(configTxt)) fail('config.json contains forbidden grade/score or CV.md text');
 if (forbidden.test(readme)) fail('README.md contains forbidden grade/score or CV.md text');
 

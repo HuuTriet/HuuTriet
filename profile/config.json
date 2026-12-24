@@ -1,0 +1,265 @@
+{
+  "username": "HuuTriet",
+  "fullName": "Nguyễn Hữu Triết",
+  "role": "Software Engineer · Full-Stack (.NET, NestJS, React) & UI/UX",
+  "cvDriveUrl": "https://drive.google.com/drive/folders/10lTpi_X_NEcVFMwPJVf_deABZi3M8MQQ?usp=sharing",
+  "taglines": [
+    "Former .NET Software Engineer Intern · FPT Software Da Nang",
+    "Founder & Solo Developer · LifeTrack Tech (NestJS, React, Docker)",
+    "Web & Graphic Designer · ARTERA HOME · TAR UMT Malaysia Exchange"
+  ],
+  "status": "Open to opportunities",
+  "location": "Da Nang, Vietnam",
+  "cacheBust": true,
+  "photo": {
+    "file": "profile/avatar.jpg"
+  },
+  "about": {
+    "bio": [
+      "Final-year Software Engineering student at FPT University Da Nang, focused on building reliable full-stack systems and clean visual interfaces.",
+      "Experienced across backend engineering at FPT Software, solo product architecture at LifeTrack Tech, and brand/web design at ARTERA HOME."
+    ],
+    "journey": [
+      {
+        "year": "2026",
+        "accent": "apricot",
+        "title": "Web & Graphic Designer — ARTERA HOME",
+        "detail": "Brand identity & web visuals · Shipped Badminton Pro Online (Godot 4.8) & SEB Test LMS"
+      },
+      {
+        "year": "2025",
+        "accent": "sage",
+        "title": "Intern .NET Engineer — FSoft Da Nang & Founder — LifeTrack Tech",
+        "detail": "ASP.NET Core Clean Architecture · Built 5-service Docker healthcare platform with Gemini AI"
+      },
+      {
+        "year": "2024",
+        "accent": "periwinkle",
+        "title": "Cultural Exchange — TAR UMT Kuala Lumpur, Malaysia",
+        "detail": "International Software Engineering studies · Top 9 National Round Huawei ICT Competition"
+      },
+      {
+        "year": "2023",
+        "accent": "lavender",
+        "title": "EIA & Digital Terrain Model (DTM) Analyst",
+        "detail": "Environmental impact assessments, terrain modeling, meteorological & hydrological data"
+      },
+      {
+        "year": "2022",
+        "accent": "rose",
+        "title": "FPT University Da Nang · Freelancer (Upwork & OneForma)",
+        "detail": "Started B.Sc. Software Engineering · 1st Place Mathematical Logic Competition Da Nang"
+      }
+    ]
+  },
+  "cv": {
+    "headline": "Full-Stack Engineer (.NET / NestJS / React) · UI/UX & Brand Designer",
+    "availability": "Open to Full-Stack, Backend & UI/UX Roles",
+    "summary": "Final-year Software Engineering student at FPT University Da Nang (Aug 2022 – Dec 2026) combining backend engineering discipline (FSoft .NET internship, Clean Architecture, Docker/Kong/Consul) with hands-on UI/UX and graphic design craft (ARTERA HOME, Upwork, LifeTrack Tech).",
+    "experience": [
+      {
+        "role": "Intern .NET (Software Engineer)",
+        "org": "FSoft Da Nang — FPT Software",
+        "period": "Apr 2025 – Sep 2025",
+        "accent": "periwinkle",
+        "bullets": [
+          "Built ASP.NET Core & EF Core RESTful APIs with Clean Architecture, SOLID & JWT auth",
+          "SQL Server optimization, Swagger/OpenAPI, xUnit/Moq tests & CI/CD in Agile/Scrum"
+        ]
+      },
+      {
+        "role": "Web & Graphic Designer",
+        "org": "ARTERA HOME",
+        "period": "Jan 2026 – Mar 2026",
+        "accent": "apricot",
+        "bullets": [
+          "Developed brand identity and visual web content aligned with aesthetic guidelines"
+        ]
+      },
+      {
+        "role": "EIA & DTM Data Analyst",
+        "org": "Environmental & Regional Forecasting",
+        "period": "Mar 2023 – Present",
+        "accent": "sage",
+        "bullets": [
+          "Environmental impact assessments, DTM analysis & meteorological/hydrological data"
+        ]
+      },
+      {
+        "role": "Freelancer — Web, Graphic & Copywriting",
+        "org": "Upwork & OneForma",
+        "period": "Oct 2022 – Present",
+        "accent": "rose",
+        "bullets": [
+          "Web design, graphic design and content creation for international clients"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Sc. in Software Engineering",
+        "school": "FPT University Da Nang",
+        "period": "Aug 2022 – Dec 2026",
+        "focus": "Full-Stack Web, Software Architecture, DSA, Databases & ML"
+      },
+      {
+        "degree": "Cultural Exchange Program",
+        "school": "TAR UMT · Kuala Lumpur, Malaysia",
+        "period": "2023 – 2024",
+        "focus": "Software Engineering & Computer Science (international program)"
+      }
+    ],
+    "awards": [
+      { "title": "Top 9 National Round — Huawei ICT Competition", "place": "Vietnam Round" },
+      { "title": "1st Place — Mathematical Logic Competition", "place": "Da Nang, 2022" }
+    ],
+    "certifications": [
+      { "name": "Gemini Certified Educator", "issuer": "Google for Education", "accent": "periwinkle" },
+      { "name": "AI For Everyone", "issuer": "DeepLearning.AI", "accent": "rose" },
+      { "name": "UX Research & Design", "issuer": "Univ. of Michigan", "accent": "sand" },
+      { "name": "Web Design for Everybody", "issuer": "Univ. of Michigan", "accent": "sage" },
+      { "name": "Software Dev Lifecycle", "issuer": "Univ. of Minnesota", "accent": "lavender" },
+      { "name": "Project Management", "issuer": "UC Irvine", "accent": "apricot" },
+      { "name": "Academic Skills Success", "issuer": "Univ. of Sydney", "accent": "periwinkle" }
+    ],
+    "competencies": [
+      { "name": "Backend APIs (ASP.NET Core · NestJS · Node)", "level": 92, "accent": "periwinkle" },
+      { "name": "Full-Stack Web (React 18 · Next.js · TypeScript)", "level": 90, "accent": "sage" },
+      { "name": "UI/UX & Brand Design (Figma · ARTERA HOME)", "level": 88, "accent": "apricot" },
+      { "name": "Databases & Cache (SQL Server · Postgres · Redis)", "level": 86, "accent": "sand" },
+      { "name": "DevOps & Microservices (Docker · AWS · Kong)", "level": 84, "accent": "lavender" },
+      { "name": "AI & 3D Integration (Gemini · Claude · Godot)", "level": 82, "accent": "rose" }
+    ],
+    "languages": [
+      { "name": "Vietnamese", "level": "Native" },
+      { "name": "English", "level": "Professional" },
+      { "name": "Japanese", "level": "Conversational" }
+    ]
+  },
+  "stackGroups": [
+    {
+      "label": "Languages",
+      "accent": "apricot",
+      "tools": ["C#", "TypeScript", "JavaScript", "Java", "Python", "SQL", "GDScript", "HTML5"]
+    },
+    {
+      "label": "Frontend & Design",
+      "accent": "periwinkle",
+      "tools": ["React", "Next.js", "Tailwind CSS", "MUI", "Zustand", "Vite", "Sass", "Figma"]
+    },
+    {
+      "label": "Backend & Microservices",
+      "accent": "lavender",
+      "tools": [".NET", "NestJS", "Node.js", "Express", "FastAPI", "Kong", "Consul", "Stripe"]
+    },
+    {
+      "label": "Data, Cloud & AI",
+      "accent": "sage",
+      "tools": ["SQL Server", "PostgreSQL", "MySQL", "Redis", "Docker", "AWS", "Nginx", "Gemini AI"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "lifetrack",
+      "name": "LifeTrack Tech",
+      "role": "Founder & Solo Developer",
+      "url": "https://github.com/HuuTriet/LifeTrack-Tech",
+      "description": "Elderly health and medication-monitoring platform integrating RxNav, Gmail SMTP & Gemini AI on a 5-service Docker stack with Kong & Consul.",
+      "language": "TypeScript",
+      "tags": ["NestJS 10", "React 18", "Gemini AI", "Docker"],
+      "status": "Founder",
+      "accent": "sage"
+    },
+    {
+      "id": "crypto",
+      "name": "CryptoTradingWeb",
+      "role": "Backend Developer",
+      "url": "https://github.com/HuuTriet/CryptoTradingWeb",
+      "description": "Real-time crypto platform featuring CoinGecko & SignalR market feeds, Redis caching, Hangfire jobs, Binance trading & Stripe billing.",
+      "language": "C#",
+      "tags": ["ASP.NET Core", "SignalR", "Redis", "Stripe"],
+      "status": "FinTech",
+      "accent": "sand"
+    },
+    {
+      "id": "handbook",
+      "name": "Handbook Platform",
+      "role": "Sole UI/UX & Full-Stack Dev",
+      "url": "https://github.com/HuuTriet",
+      "description": "Designed end-to-end UI from scratch; built React + TypeScript + Vite frontend with Java + Node.js API, Dockerized on AWS EC2, Nginx & S3.",
+      "language": "TypeScript",
+      "tags": ["React", "Java + Node", "AWS EC2", "Nginx"],
+      "status": "UI/UX + Cloud",
+      "accent": "apricot"
+    },
+    {
+      "id": "badminton",
+      "name": "Badminton Pro Online",
+      "role": "3D Game & Backend Creator",
+      "url": "https://github.com/HuuTriet/badminton-game",
+      "description": "10-hero 3D arcade badminton (PC, Android & Web) with full BWF 1v1/2v2 rules, FastAPI, PostgreSQL 16, Redis & ENet UDP game server.",
+      "language": "GDScript",
+      "tags": ["Godot 4.8", "FastAPI", "ENet UDP", "Docker"],
+      "status": "3D Game",
+      "accent": "rose"
+    },
+    {
+      "id": "seb",
+      "name": "SEB Test LMS",
+      "role": "Full-Stack Creator",
+      "url": "https://github.com/HuuTriet/seb-test-lms",
+      "liveUrl": "https://seb-test-lms.vercel.app",
+      "description": "Safe Exam Browser integration LMS built with Next.js 14 App Router, TypeScript and cryptographic ConfigKeyHash header verification.",
+      "language": "TypeScript",
+      "tags": ["Next.js 14", "SEB Auth", "Vercel"],
+      "status": "Live",
+      "accent": "periwinkle"
+    },
+    {
+      "id": "edtech",
+      "name": "FPT Ôn Tập & AI Bot",
+      "role": "Creator & AI Automation",
+      "url": "https://github.com/HuuTriet/fpt-ontap",
+      "liveUrl": "https://huutriet.github.io/fpt-ontap/",
+      "description": "Zero-dependency FPT study & timed exam portal (585+ flashcards) paired with a 24/7 Claude AI Facebook Fanpage Messenger bot.",
+      "language": "JavaScript",
+      "tags": ["Claude AI", "Graph API", "585+ Cards"],
+      "status": "Live",
+      "accent": "lavender"
+    }
+  ],
+  "links": [
+    {
+      "id": "cv",
+      "icon": "cv",
+      "label": "Curriculum Vitae",
+      "handle": "Google Drive · PDF",
+      "url": "https://drive.google.com/drive/folders/10lTpi_X_NEcVFMwPJVf_deABZi3M8MQQ?usp=sharing",
+      "accent": "apricot"
+    },
+    {
+      "id": "linkedin",
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/huutrietse",
+      "url": "https://www.linkedin.com/in/huutrietse/",
+      "accent": "periwinkle"
+    },
+    {
+      "id": "email",
+      "icon": "email",
+      "label": "Email",
+      "handle": "nhuutriet04@gmail.com",
+      "url": "mailto:nhuutriet04@gmail.com",
+      "accent": "rose"
+    },
+    {
+      "id": "portal",
+      "icon": "globe",
+      "label": "Live Portal",
+      "handle": "fpt-ontap · seb-lms",
+      "url": "https://huutriet.github.io/fpt-ontap/",
+      "accent": "sage"
+    }
+  ]
+}

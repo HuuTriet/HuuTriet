@@ -16,24 +16,24 @@
 </p>
 
 <p align="center">
-<a href="https://drive.google.com/drive/folders/10lTpi_X_NEcVFMwPJVf_deABZi3M8MQQ?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/cv-dark.a1ce0319.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/cv-light.d1675f81.svg"><img src="profile/cards/cv-light.d1675f81.svg" width="100%" alt="Curriculum Vitae of Nguyễn Hữu Triết — Open full CV on Google Drive"></picture></a>
+<a href="https://drive.google.com/drive/folders/10lTpi_X_NEcVFMwPJVf_deABZi3M8MQQ?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/cv-dark.23caa097.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/cv-light.1d7c4f66.svg"><img src="profile/cards/cv-light.1d7c4f66.svg" width="100%" alt="Curriculum Vitae of Nguyễn Hữu Triết — Open full CV on Google Drive"></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/velocity-dark.babbb239.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/velocity-light.9f919661.svg"><img src="profile/cards/velocity-light.9f919661.svg" width="100%" alt="Weekly Velocity Curve for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/velocity-dark.29a18239.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/velocity-light.bbe9b1e5.svg"><img src="profile/cards/velocity-light.bbe9b1e5.svg" width="100%" alt="Weekly Velocity Curve for @HuuTriet"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.0ec51fec.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.efdda601.svg"><img src="profile/cards/contributions-light.efdda601.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 505 contributions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.ae87373b.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.eeb8d95d.svg"><img src="profile/cards/contributions-light.eeb8d95d.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 509 contributions"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.6e3ab3e7.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.0fcbf5f7.svg"><img src="profile/cards/skyline-3d-light.0fcbf5f7.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.39da07ec.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.f423bce0.svg"><img src="profile/cards/skyline-3d-light.f423bce0.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/metrics-dark.2b07227f.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/metrics-light.6c56dca5.svg"><img src="profile/cards/metrics-light.6c56dca5.svg" width="49%" alt="GitHub Metrics &amp; Rank B+ for @HuuTriet"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.a91683df.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.437d92ad.svg"><img src="profile/cards/languages-light.437d92ad.svg" width="49%" alt="Languages: JavaScript 41%, TypeScript 26%, HTML 16%, GDScript 6%, C# 4%, Other 6%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/metrics-dark.c2dd3907.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/metrics-light.684c16fb.svg"><img src="profile/cards/metrics-light.684c16fb.svg" width="49%" alt="GitHub Metrics &amp; Rank B for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.a4ba99f4.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.c40d175d.svg"><img src="profile/cards/languages-light.c40d175d.svg" width="49%" alt="Languages: JavaScript 45%, HTML 17%, TypeScript 15%, GDScript 8%, C# 6%, Other 8%"></picture>
 </p>
 
 <p align="center">

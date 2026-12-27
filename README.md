@@ -20,15 +20,15 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/velocity-dark.29a18239.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/velocity-light.bbe9b1e5.svg"><img src="profile/cards/velocity-light.bbe9b1e5.svg" width="100%" alt="Weekly Velocity Curve for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/velocity-dark.5de6d211.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/velocity-light.6b760e83.svg"><img src="profile/cards/velocity-light.6b760e83.svg" width="100%" alt="Weekly Velocity Curve for @HuuTriet"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.d46a3a36.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.1100cce9.svg"><img src="profile/cards/contributions-light.1100cce9.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 509 contributions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.36e4851d.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.715d950f.svg"><img src="profile/cards/contributions-light.715d950f.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 509 contributions"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.80f92bc4.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.3f7db354.svg"><img src="profile/cards/skyline-3d-light.3f7db354.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.116e94af.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.99ff4e2f.svg"><img src="profile/cards/skyline-3d-light.99ff4e2f.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
 </p>
 
 <p align="center">

@@ -20,20 +20,20 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/velocity-dark.5de6d211.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/velocity-light.6b760e83.svg"><img src="profile/cards/velocity-light.6b760e83.svg" width="100%" alt="Weekly Velocity Curve for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/velocity-dark.56dbfc17.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/velocity-light.1b47a436.svg"><img src="profile/cards/velocity-light.1b47a436.svg" width="100%" alt="Weekly Velocity Curve for @HuuTriet"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.9e5aa8aa.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.63982f83.svg"><img src="profile/cards/contributions-light.63982f83.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 509 contributions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.2afcb082.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.a551955e.svg"><img src="profile/cards/contributions-light.a551955e.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 514 contributions"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.5eb10c42.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.eaba4dc7.svg"><img src="profile/cards/skyline-3d-light.eaba4dc7.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.31a7379d.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.fd3ef4fd.svg"><img src="profile/cards/skyline-3d-light.fd3ef4fd.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/metrics-dark.c2dd3907.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/metrics-light.684c16fb.svg"><img src="profile/cards/metrics-light.684c16fb.svg" width="49%" alt="GitHub Metrics &amp; Rank B for @HuuTriet"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.a4ba99f4.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.c40d175d.svg"><img src="profile/cards/languages-light.c40d175d.svg" width="49%" alt="Languages: JavaScript 45%, HTML 17%, TypeScript 15%, GDScript 8%, C# 6%, Other 8%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/metrics-dark.a8196733.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/metrics-light.cf4f4ec3.svg"><img src="profile/cards/metrics-light.cf4f4ec3.svg" width="49%" alt="GitHub Metrics &amp; Rank B for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.bff4d626.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.18a61627.svg"><img src="profile/cards/languages-light.18a61627.svg" width="49%" alt="Languages: JavaScript 33%, HTML 21%, TypeScript 19%, GDScript 10%, C# 7%, Other 10%"></picture>
 </p>
 
 <p align="center">

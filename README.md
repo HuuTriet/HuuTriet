@@ -24,11 +24,11 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.2afcb082.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.a551955e.svg"><img src="profile/cards/contributions-light.a551955e.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 514 contributions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.0387fd6f.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/contributions-light.308ded4b.svg"><img src="profile/cards/contributions-light.308ded4b.svg" width="100%" alt="Monet Pastel Contribution Calendar for @HuuTriet: 514 contributions"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.31a7379d.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.fd3ef4fd.svg"><img src="profile/cards/skyline-3d-light.fd3ef4fd.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/skyline-3d-dark.ca626a46.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/skyline-3d-light.331f2010.svg"><img src="profile/cards/skyline-3d-light.331f2010.svg" width="100%" alt="Pastel 3D Isometric Contribution Skyline for @HuuTriet"></picture>
 </p>
 
 <p align="center">
